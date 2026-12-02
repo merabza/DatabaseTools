@@ -16,8 +16,8 @@
     <PackageVersion Include="System.Data.OleDb" Version="11.0.0" />
     <PackageVersion Include="System.Data.SQLite.Core" Version="1.0.119" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
-    <PackageVersion Include="SystemTools.SharedKernel" Version="1.0.9830.30861" />
-    <PackageVersion Include="SystemTools.SystemToolsShared" Version="1.0.9830.30861" />
+    <PackageVersion Include="SystemTools.SharedKernel" Version="1.0.9832.25741" />
+    <PackageVersion Include="SystemTools.SystemToolsShared" Version="1.0.9832.25741" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5" />
   </ItemGroup>
